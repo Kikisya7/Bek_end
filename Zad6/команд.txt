@@ -1,0 +1,12 @@
+cd C:\Users\Kikisya\Desktop\Лаб\backend\lab2_Bek\Zad6
+
+node task1.js
+hello 123 world
+
+ctrl c
+
+node task2.js
+hello world test 123
+
+node task3.js
+error success 123 warning

@@ -1,0 +1,8 @@
+cd C:\Users\Kikisya\Desktop\Лаб\backend\lab2_Bek\Zad4
+
+node server.js
+
+другой смд
+cd C:\Users\Kikisya\Desktop\Лаб\backend\lab2_Bek\Zad4
+
+node client.js
